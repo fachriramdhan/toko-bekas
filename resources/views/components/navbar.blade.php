@@ -1,7 +1,7 @@
 <header class="border-b border-gray-200 bg-white sticky top-0 z-50">
     <div class="mx-auto max-w-7xl px-4 py-3 flex items-center justify-between">
         <!-- Logo -->
-        <a href="{{ route('home') }}" class="text-xl font-bold text-emerald-600">RachaEndless</a>
+        <a href="{{ route('home') }}" class="text-xl font-bold text-emerald-600">LokaPreloved</a>
 
         <!-- Search (Desktop) -->
         <div class="hidden md:flex flex-1 mx-6">

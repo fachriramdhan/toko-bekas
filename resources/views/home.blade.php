@@ -1,6 +1,6 @@
 @extends('layouts.app')
 
-@section('title', 'RachaEndless')
+@section('title', 'LokaPreloved')
 
 @section('content')
 
@@ -36,7 +36,7 @@
         <!-- Content -->
         <div class="relative z-10 text-white px-2">
             <h2 class="text-xl sm:text-2xl md:text-3xl font-extrabold tracking-tight">
-                🛍️ RachaEndless — for the endlessly fashionable you
+                🛍️ LokaPreloved — for the endlessly fashionable you
             </h2>
         </div>
     </div>

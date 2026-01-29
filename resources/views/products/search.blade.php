@@ -1,6 +1,6 @@
 @extends('layouts.app')
 
-@section('title', 'Hasil Pencarian: ' . $search . ' - RachaEndless')
+@section('title', 'Hasil Pencarian: ' . $search . ' - LokaPreloved')
 
 @section('content')
 

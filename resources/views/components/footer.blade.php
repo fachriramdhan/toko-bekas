@@ -5,7 +5,7 @@
         <div class="col-span-2 md:col-span-1">
             <div class="flex items-center gap-2 mb-3">
                 <i class="fa-solid fa-bag-shopping text-primary-600 text-xl"></i>
-                <span class="text-lg font-bold text-gray-800">RachaEndless</span>
+                <span class="text-lg font-bold text-gray-800">LokaPreloved</span>
             </div>
             <p class="text-gray-600 text-sm leading-relaxed">
                 Temukan fashion preloved dan barang bekas berkualitas dengan harga ramah kantong. 🌿✨
@@ -68,6 +68,6 @@
 
     <!-- Bottom -->
     <div class="text-center text-xs text-gray-500 py-4 border-t border-gray-200">
-        © {{ date('Y') }} <span class="font-semibold text-gray-700">RachaEndless</span>. All rights reserved.
+        © {{ date('Y') }} <span class="font-semibold text-gray-700">LokaPreloved</span>. All rights reserved.
     </div>
 </footer>

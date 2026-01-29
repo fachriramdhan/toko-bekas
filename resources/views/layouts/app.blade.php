@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>@yield('title', 'RachaEndless - Fashion Preloved Berkualitas')</title>
+    <title>@yield('title', 'LokaPreloved - Fashion Preloved Berkualitas')</title>
     <meta name="description" content="@yield('description', 'Toko fashion preloved dan barang bekas berkualitas dengan harga terjangkau')">
 
     @vite(['resources/css/app.css', 'resources/js/app.js'])

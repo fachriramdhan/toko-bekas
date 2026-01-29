@@ -1,6 +1,6 @@
 @extends('layouts.app')
 
-@section('title', $product->name . ' - RachaEndless')
+@section('title', $product->name . ' - LokaPreloved')
 @section('description', $product->description)
 
 @section('content')
