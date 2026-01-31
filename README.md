@@ -8,7 +8,7 @@
 
 > Platform e-commerce modern untuk menjual barang bekas berkualitas dengan harga terjangkau. Dibangun dengan Laravel 11, Tailwind CSS, dan MySQL.
 
-**🌐 Live Demo:** [https://rachaendless.infinityfreeapp.com](https://rachaendless.infinityfreeapp.com)
+**🌐 Live Demo:** ---
 
 ---
 
