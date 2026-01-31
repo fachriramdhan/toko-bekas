@@ -502,36 +502,6 @@ Jika menemukan bug, silakan buat issue dengan:
 
 ---
 
-## 📝 Roadmap
-
-### Version 1.0 ✅
-- [x] Basic CRUD produk
-- [x] Category & subcategory management
-- [x] Responsive design
-- [x] Search functionality
-- [x] Product detail page
-- [x] WhatsApp & Shopee integration
-
-### Version 2.0 (Planned)
-- [ ] User authentication & authorization
-- [ ] Admin panel untuk manage produk
-- [ ] Shopping cart functionality
-- [ ] Wishlist/Favorite products
-- [ ] Advanced filtering & sorting
-- [ ] Rating & review system
-- [ ] Payment gateway integration
-- [ ] Email notifications
-- [ ] Analytics dashboard
-
-### Version 3.0 (Future)
-- [ ] Multi-vendor support
-- [ ] Live chat
-- [ ] Progressive Web App (PWA)
-- [ ] API REST untuk mobile app
-- [ ] AI-powered product recommendations
-
----
-
 ## 📄 License
 
 Project ini menggunakan [MIT License](LICENSE).
@@ -555,7 +525,7 @@ copies of the Software...
 **Fachri Ramdhan**
 
 - GitHub: [@fachriramdhan](https://github.com/fachriramdhan)
-- LinkedIn: [Your LinkedIn](https://linkedin.com/in/fachriramdhan)
+- LinkedIn: [fachriramdhan](https://linkedin.com/in/fachriramdhan)
 - Email: fachriramdhan04@email.com
 
 ---
